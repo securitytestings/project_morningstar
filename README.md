@@ -61,20 +61,6 @@ The environment supports 11 users:
 | Active Directory administration | No | No | No | Limited as role requires |
 Access should be assigned to AD security groups rather than individual users wherever possible. Private teacher areas must be protected with least-privilege permissions, and the website account must not have access to student data unless explicitly required.
 ## Active Directory Design
-### Suggested Organizational Unit Structure
-```text
-TheMorningstar
-├── Users
-│   ├── Teachers
-│   ├── Administration
-│   ├── Principal
-│   └── Administrator-Web-Designer
-├── Computers
-│   ├── Windows11
-│   └── Linux
-├── Servers
-└── Groups
-```
 ### Suggested Security Groups
 - `GRP_TEACHERS`
 - `GRP_ADMINISTRATION`
