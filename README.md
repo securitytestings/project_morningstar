@@ -1,5 +1,7 @@
-# The Morningstar Primary School IT Infrastructure
+# The Morningstar Project
+
 ## Project Overview
+
 **Project 2 – School Management** is an infrastructure project for _The Morningstar_, a primary school opening in a newly completed housing estate.
 The project creates one managed working environment so staff no longer rely on separate agendas, spreadsheets, or personal systems. The implementation prioritizes:
 - Protection of sensitive student and staff data
