@@ -36,28 +36,6 @@ The environment supports 11 users:
 - Perform part-time administration and website design tasks
 - View administrative resources required for support
 - Access the general environment but not the contents of private teacher drives
-## Proposed Infrastructure
-```text
-                         Internet
-                            |
-                       IPFire Firewall
-                            |
-                      Internal Network
-                            |
-          +-----------------+-----------------+
-          |                 |                 |
-   Windows Server AD      File Server      Web & Database
-   (Windows Server 2025)  (SMB/NFS)        (Linux/open source)
-          |                 |
-     Domain services    Private & General
-     DNS, DHCP, GPO     network shares
-          |
-  +-------+-------+
-  |               |
-Windows 11 PCs  Linux Client
-  |               |
-Network printer + principal printer
-```
 ### Core Components
 | Component | Planned platform | Purpose |
 |---|---|---|
